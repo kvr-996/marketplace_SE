@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Chen_ER_Hyperlocal" id="chen-hyperlocal">
+    <mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+
+        <!-- === ENTITIES: Rectangles === -->
+        <!-- Users -->
+        <mxCell id="e_users" value="Users" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="60" width="180" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Admins -->
+        <mxCell id="e_admins" value="Admins" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="320" y="60" width="180" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Shops -->
+        <mxCell id="e_shops" value="Shops (Sellers)" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="180" width="220" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Products -->
+        <mxCell id="e_products" value="Products" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="320" y="180" width="220" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- ProductImages -->
+        <mxCell id="e_prodimages" value="ProductImages" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="620" y="120" width="180" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- ProductReviews -->
+        <mxCell id="e_prodreviews" value="ProductReviews" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="620" y="220" width="200" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Orders -->
+        <mxCell id="e_orders" value="Orders" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="60" y="340" width="180" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Conversation -->
+        <mxCell id="e_conversation" value="Conversation" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="320" y="340" width="220" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- Messages -->
+        <mxCell id="e_messages" value="Messages" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="620" y="340" width="180" height="40" as="geometry"/>
+        </mxCell>
+
+        <!-- === ATTRIBUTES: Ovals === -->
+        <!-- Users attributes -->
+        <mxCell id="a_userId" value="userId (PK)" style="ellipse;whiteSpace=wrap;html=1;strokeWidth=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="120" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_nameU" value="name" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="70" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_emailU" value="email (UNIQUE)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="105" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_passwordU" value="password" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="140" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_avatarU" value="avatar" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="175" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_phoneU" value="phoneNumber" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="210" width="110" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_addressU" value="address" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="245" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_cityU" value="city" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="280" width="80" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_countryU" value="country" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="315" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_zipU" value="zipcode" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="350" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_latU" value="latitude" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="385" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_longU" value="longitude" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="420" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_createdU" value="createdAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="455" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_updatedU" value="updatedAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="490" width="100" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Admins attributes -->
+        <mxCell id="a_adminId" value="adminId (PK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="20" width="120" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_nameA" value="name" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="70" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_emailA" value="email (UNIQUE)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="105" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_passwordA" value="password" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="140" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_avatarA" value="avatar" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="175" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_phoneA" value="phoneNumber" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="210" width="110" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_createdA" value="createdAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="245" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_updatedA" value="updatedAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="280" width="100" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Shops attributes -->
+        <mxCell id="a_shopId" value="shopId (PK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="140" width="120" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_nameS" value="name" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="190" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_emailS" value="email (UNIQUE)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="225" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_passwordS" value="password" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="260" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_avatarS" value="avatar" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="295" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_addressS" value="address" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="330" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_phoneS" value="phoneNumber" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="365" width="110" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_zipS" value="zipcode" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="400" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_descS" value="description" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="435" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_withdrawS" value="withdrawMethod" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="470" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_balanceS" value="availableBalance" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="505" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_latS" value="latitude" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="540" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_longS" value="longitude" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="575" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_createdS" value="createdAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="610" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_updatedS" value="updatedAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="60" y="645" width="100" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Products attributes -->
+        <mxCell id="a_productId" value="productId (PK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="140" width="120" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_nameP" value="name" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="190" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_descP" value="description" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="225" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_catP" value="category" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="260" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_tagsP" value="tags" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="295" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_origP" value="originalPrice" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="330" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_discP" value="discountPrice" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="365" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_stockP" value="stock" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="400" width="80" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_ratingsP" value="ratings" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="435" width="80" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_shopIdFK" value="shopId (FK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="470" width="110" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_createdP" value="createdAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="505" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_updatedP" value="updatedAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="540" width="100" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- ProductImages attributes -->
+        <mxCell id="a_imageId" value="imageId (PK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="80" width="120" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_productIdImgFK" value="productId (FK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="120" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_imageUrl" value="imageUrl" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="155" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_createdImg" value="createdAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="190" width="100" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- ProductReviews attributes -->
+        <mxCell id="a_reviewId" value="reviewId (PK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="200" width="120" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_productIdRevFK" value="productId (FK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="240" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_userIdRevFK" value="userId (FK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="275" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_ratingRev" value="rating" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="310" width="80" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_commentRev" value="comment" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="345" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_createdRev" value="createdAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="380" width="100" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Orders attributes -->
+        <mxCell id="a_orderId" value="orderId (PK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="300" width="120" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_cart" value="cart (JSON)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="340" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_shipping" value="shippingAddress (JSON)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="375" width="140" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_userJSON" value="user (JSON)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="410" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_totalPrice" value="totalPrice" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="445" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_paymentInfo" value="paymentInfo (JSON)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="480" width="130" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_shopIdOrderFK" value="shopId (FK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="515" width="110" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_status" value="status" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="550" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_deliveredAt" value="deliveredAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="585" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_createdOrder" value="createdAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="620" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_updatedOrder" value="updatedAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="655" width="100" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Conversation attributes -->
+        <mxCell id="a_convId" value="conversationId (PK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="300" width="140" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_groupTitle" value="groupTitle" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="345" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_userIdConvFK" value="userId (FK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="380" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_sellerIdConvFK" value="sellerId (FK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="415" width="110" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_lastMessage" value="lastMessage" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="450" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_lastMessageId" value="lastMessageId" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="485" width="120" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_createdConv" value="createdAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="520" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_updatedConv" value="updatedAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="320" y="555" width="100" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- Messages attributes -->
+        <mxCell id="a_messageId" value="messageId (PK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="300" width="120" height="36" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_conversationIdMsgFK" value="conversationId (FK)" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="340" width="140" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_senderMsg" value="sender" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="375" width="80" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_textMsg" value="text" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="410" width="100" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_imagesMsg" value="images" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="445" width="90" height="28" as="geometry"/>
+        </mxCell>
+        <mxCell id="a_createdMsg" value="createdAt" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="620" y="480" width="100" height="28" as="geometry"/>
+        </mxCell>
+
+        <!-- === RELATIONSHIPS: Diamonds === -->
+        <!-- Shop creates Products -->
+        <mxCell id="r_creates" value="creates" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="200" y="230" width="120" height="60" as="geometry"/>
+        </mxCell>
+
+        <!-- Product has ProductImages -->
+        <mxCell id="r_hasImages" value="has" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="500" y="140" width="80" height="48" as="geometry"/>
+        </mxCell>
+
+        <!-- Product receives ProductReviews -->
+        <mxCell id="r_receives" value="receives" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="500" y="240" width="90" height="48" as="geometry"/>
+        </mxCell>
+
+        <!-- User writes ProductReviews -->
+        <mxCell id="r_writes" value="writes" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="440" y="260" width="90" height="48" as="geometry"/>
+        </mxCell>
+
+        <!-- Shop fulfills Orders -->
+        <mxCell id="r_fulfills" value="fulfills" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="180" y="380" width="100" height="48" as="geometry"/>
+        </mxCell>
+
+        <!-- Shop participates Conversation -->
+        <mxCell id="r_participates" value="participates" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="420" y="260" width="120" height="48" as="geometry"/>
+        </mxCell>
+
+        <!-- User initiates Conversation -->
+        <mxCell id="r_initiates" value="initiates" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="240" y="300" width="100" height="48" as="geometry"/>
+        </mxCell>
+
+        <!-- Conversation contains Messages -->
+        <mxCell id="r_contains" value="contains" style="rhombus;whiteSpace=wrap;html=1;strokeWidth=2;" vertex="1" parent="1">
+          <mxGeometry x="470" y="360" width="110" height="48" as="geometry"/>
+        </mxCell>
+
+        <!-- === EDGES: Connectors between Entities, Attributes, Relationships === -->
+        <!-- Connect Users rectangle to its attributes (edges from entity to each oval) -->
+        <mxCell id="edge_u_userId" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_userId" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_name" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_nameU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_email" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_emailU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_password" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_passwordU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_avatar" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_avatarU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_phone" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_phoneU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_address" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_addressU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_city" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_cityU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_country" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_countryU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_zip" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_zipU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_lat" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_latU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_long" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_longU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_created" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_createdU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_u_updated" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="a_updatedU" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Admins attributes edges -->
+        <mxCell id="edge_a_adminId" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_admins" target="a_adminId" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_nameA" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_admins" target="a_nameA" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_emailA" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_admins" target="a_emailA" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_passwordA" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_admins" target="a_passwordA" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_avatarA" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_admins" target="a_avatarA" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_phoneA" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_admins" target="a_phoneA" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_createdA" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_admins" target="a_createdA" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_updatedA" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_admins" target="a_updatedA" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Shops attributes edges -->
+        <mxCell id="edge_a_shopId" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_shopId" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_nameS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_nameS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_emailS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_emailS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_passwordS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_passwordS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_avatarS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_avatarS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_addressS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_addressS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_phoneS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_phoneS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_zipS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_zipS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_descS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_descS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_withdrawS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_withdrawS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_balanceS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_balanceS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_latS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_latS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_longS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_longS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_createdS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_createdS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_updatedS" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="a_updatedS" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Products attribute edges -->
+        <mxCell id="edge_a_productId" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_productId" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_nameP" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_nameP" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_descP" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_descP" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_catP" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_catP" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_tagsP" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_tagsP" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_origP" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_origP" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_discP" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_discP" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_stockP" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_stockP" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_ratingsP" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_ratingsP" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_shopIdFK" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_shopIdFK" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_createdP" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_createdP" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_updatedP" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="a_updatedP" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- ProductImages attribute edges -->
+        <mxCell id="edge_a_imageId" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodimages" target="a_imageId" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_productIdImgFK" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodimages" target="a_productIdImgFK" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_imageUrl" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodimages" target="a_imageUrl" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_createdImg" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodimages" target="a_createdImg" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- ProductReviews attribute edges -->
+        <mxCell id="edge_a_reviewId" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodreviews" target="a_reviewId" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_productIdRevFK" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodreviews" target="a_productIdRevFK" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_userIdRevFK" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodreviews" target="a_userIdRevFK" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_ratingRev" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodreviews" target="a_ratingRev" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_commentRev" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodreviews" target="a_commentRev" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_createdRev" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodreviews" target="a_createdRev" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Orders attribute edges -->
+        <mxCell id="edge_a_orderId" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="a_orderId" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_cart" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="a_cart" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_shipping" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="a_shipping" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_userJSON" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="a_userJSON" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_totalPrice" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="a_totalPrice" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_paymentInfo" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="a_paymentInfo" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_shopIdOrderFK" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="a_shopIdOrderFK" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_status" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="a_status" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_deliveredAt" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="a_deliveredAt" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_createdOrder" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="a_createdOrder" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_updatedOrder" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="a_updatedOrder" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Conversation attribute edges -->
+        <mxCell id="edge_a_convId" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_conversation" target="a_convId" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_groupTitle" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_conversation" target="a_groupTitle" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_userIdConvFK" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_conversation" target="a_userIdConvFK" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_sellerIdConvFK" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_conversation" target="a_sellerIdConvFK" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_lastMessage" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_conversation" target="a_lastMessage" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_lastMessageId" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_conversation" target="a_lastMessageId" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_createdConv" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_conversation" target="a_createdConv" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_updatedConv" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_conversation" target="a_updatedConv" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Messages attribute edges -->
+        <mxCell id="edge_a_messageId" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_messages" target="a_messageId" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_conversationIdMsgFK" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_messages" target="a_conversationIdMsgFK" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_senderMsg" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_messages" target="a_senderMsg" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_textMsg" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_messages" target="a_textMsg" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_imagesMsg" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_messages" target="a_imagesMsg" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_a_createdMsg" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_messages" target="a_createdMsg" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- === Connect Entities to Relationships (diamonds) === -->
+        <!-- Shops -- creates -- Products -->
+        <mxCell id="edge_shop_creates" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="r_creates" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_products_creates" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="r_creates" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Products -- has -- ProductImages -->
+        <mxCell id="edge_products_hasImages" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="r_hasImages" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_prodimages_has" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodimages" target="r_hasImages" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Products -- receives -- ProductReviews -->
+        <mxCell id="edge_products_receives" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_products" target="r_receives" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_prodreviews_receives" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodreviews" target="r_receives" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Users -- writes -- ProductReviews -->
+        <mxCell id="edge_users_writes" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="r_writes" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_prodreviews_writes" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_prodreviews" target="r_writes" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Shops -- fulfills -- Orders -->
+        <mxCell id="edge_shops_fulfills" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="r_fulfills" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_orders_fulfills" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_orders" target="r_fulfills" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Shops -- participates -- Conversation -->
+        <mxCell id="edge_shops_participates" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_shops" target="r_participates" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_conversation_participates" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_conversation" target="r_participates" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Users -- initiates -- Conversation -->
+        <mxCell id="edge_users_initiates" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_users" target="r_initiates" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_conversation_initiates" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_conversation" target="r_initiates" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+        <!-- Conversation -- contains -- Messages -->
+        <mxCell id="edge_conversation_contains" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_conversation" target="r_contains" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        <mxCell id="edge_messages_contains" style="edgeStyle=elbowEdgeStyle;rounded=0;orthogonal=1;html=1;" edge="1" source="e_messages" target="r_contains" parent="1">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
