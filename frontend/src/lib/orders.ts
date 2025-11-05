@@ -32,12 +32,7 @@ export const orderService = {
   async updateOrderStatus(orderId: number, status: string): Promise<Order> {
     const response = await api.put(`/order/update-order-status/${orderId}`, { status });
     return response.data.order;
-  },
-
-  async requestRefund(orderId: number, status: string): Promise<Order> {
-    const response = await api.put(`/order/order-refund/${orderId}`, { status });
-    return response.data.order;
-  },
+  }
 };
 
 

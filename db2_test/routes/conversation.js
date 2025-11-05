@@ -124,28 +124,6 @@ router.get(
 );
 
 // Update last message of conversation
-router.put(
-  '/update-last-message/:id',
-  catchAsyncErrors(async (req, res, next) => {
-    try {
-      const { lastMessage, lastMessageId } = req.body;
 
-      await pool.query(
-        'UPDATE CONVERSATION SET lastMessage = ?, lastMessageId = ?, updatedAt = NOW() WHERE id = ?',
-        [lastMessage, lastMessageId, req.params.id]
-      );
-
-      // Return updated record
-      const [updated] = await pool.query('SELECT * FROM CONVERSATION WHERE id = ?', [req.params.id]);
-
-      res.status(201).json({
-        success: true,
-        conversation: updated[0]
-      });
-    } catch (error) {
-      return next(new ErrorHandler(error.message), 500);
-    }
-  })
-);
 
 module.exports = router;

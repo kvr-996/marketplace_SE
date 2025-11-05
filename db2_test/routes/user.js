@@ -243,31 +243,6 @@ router.post(
   })
 );
 
-// --------------------- ACTIVATE USER (if needed for email verification) ---------------------
-router.post(
-  "/activation",
-  catchAsyncErrors(async (req, res, next) => {
-    try {
-      const { activation_token } = req.body;
-
-      // Verify the token
-      const decoded = jwt.verify(activation_token, process.env.JWT_SECRET_KEY);
-
-      // Check if user exists
-      const [users] = await pool.query("SELECT * FROM Users WHERE id = ?", [
-        decoded.id,
-      ]);
-      if (users.length === 0) {
-        return next(new ErrorHandler("User doesn't exist!", 400));
-      }
-
-      // User is already created, just send token to log them in
-      sendToken(users[0], 201, res);
-    } catch (error) {
-      return next(new ErrorHandler(error.message, 400));
-    }
-  })
-);
 
 // --------------------- GET USER INFO ---------------------
 router.get(
@@ -325,47 +300,6 @@ router.get(
   })
 );
 
-///user nearby shops
-// router.get("/nearby-shops/:userId", async (req, res) => {
-//   const { userId } = req.params;
-
-//   try {
-//     // Fetch user location
-//     const [users] = await pool.query(
-//       "SELECT latitude, longitude FROM users WHERE id = ?",
-//       [userId]
-//     );
-
-//     if (users.length === 0) {
-//       return res.status(404).json({ message: "User not found" });
-//     }
-
-//     const { latitude, longitude } = users[0];
-
-//     // Query nearby shops within 20 km
-//     const [shops] = await pool.query(
-//       `
-//       SELECT
-//         id, name, address, latitude, longitude,
-//         (6371 * ACOS(
-//             COS(RADIANS(?)) * COS(RADIANS(latitude)) *
-//             COS(RADIANS(longitude) - RADIANS(?)) +
-//             SIN(RADIANS(?)) * SIN(RADIANS(latitude))
-//         )) AS distance
-//       FROM shops
-//       HAVING distance < 20
-//       ORDER BY distance;
-//       `,
-//       [latitude, longitude, latitude]
-//     );
-
-//     res.json({ success: true, shops });
-//   } catch (error) {
-//     console.error(error);
-//     res.status(500).json({ message: "Error fetching nearby shops" });
-//   }
-// });
-// nearby-shops route — improved + robust
 router.get("/nearby-shops/:userId", async (req, res) => {
   const { userId } = req.params;
   const radiusKm = Number(req.query.radius ?? 20);

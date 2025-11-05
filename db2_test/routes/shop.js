@@ -475,37 +475,3 @@ router.get("/nearby-shops/:userId", async (req, res) => {
 });
 
 module.exports = router;
-
-// delete seller withdraw methods --- only seller
-router.delete(
-  "/delete-withdraw-method/",
-  isSeller,
-  catchAsyncErrors(async (req, res, next) => {
-    try {
-      const [shops] = await pool.query("SELECT * FROM Shops WHERE id = ?", [
-        req.seller.id,
-      ]);
-      if (shops.length === 0) {
-        return next(new ErrorHandler("Seller not found with this id", 400));
-      }
-
-      await pool.query("UPDATE Shops SET withdrawMethod = NULL WHERE id = ?", [
-        req.seller.id,
-      ]);
-
-      const [updatedShops] = await pool.query(
-        "SELECT * FROM Shops WHERE id = ?",
-        [req.seller.id]
-      );
-
-      res.status(201).json({
-        success: true,
-        seller: updatedShops[0],
-      });
-    } catch (error) {
-      return next(new ErrorHandler(error.message, 500));
-    }
-  })
-);
-
-module.exports = router;
